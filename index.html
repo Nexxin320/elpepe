@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sabor Azteca | Machala</title>
+    <!-- Fuentes de Google para el estilo mexicano moderno -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Permanent+Marker&display=swap" rel="stylesheet">
+    
+    <style>
+        /* Variables de Color Mexicano */
+        :root {
+            --verde-mex: #006847;
+            --rojo-mex: #CE1126;
+            --crema: #FFF9E3;
+            --amarillo: #FFD700;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Montserrat', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: var(--crema);
+            color: #333;
+        }
+
+        /* Header y Logo */
+        header {
+            background-color: var(--verde-mex);
+            color: white;
+            padding: 2rem;
+            text-align: center;
+            border-bottom: 8px solid var(--rojo-mex);
+        }
+
+        .logo {
+            font-family: 'Permanent Marker', cursive;
+            font-size: 3rem;
+            color: var(--amarillo);
+            text-shadow: 2px 2px #000;
+            letter-spacing: 2px;
+        }
+
+        header p {
+            margin-top: 5px;
+            font-size: 1.1rem;
+            font-style: italic;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            margin-top: 20px;
+        }
+
+        nav ul li { 
+            margin: 0 15px; 
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+            transition: color 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: var(--amarillo);
+        }
+
+        /* Banner Principal (Hero) */
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                        url('https://images.unsplash.com/photo-1565299585323-38d6b0865b47?auto=format&fit=crop&w=1000&q=80');
+            background-size: cover;
+            background-position: center;
+            height: 450px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+            padding: 0 20px;
+        }
+
+        .hero h1 { 
+            font-size: 3.5rem; 
+            margin-bottom: 15px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.6);
+        }
+
+        .hero p {
+            font-size: 1.3rem;
+            margin-bottom: 25px;
+        }
+
+        .btn {
+            background-color: var(--rojo-mex);
+            color: white;
+            padding: 14px 30px;
+            text-decoration: none;
+            border-radius: 25px;
+            font-weight: bold;
+            text-transform: uppercase;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+            transition: all 0.3s ease;
+        }
+
+        .btn:hover { 
+            transform: scale(1.05);
+            background-color: #a00d1d;
+        }
+
+        /* Menú Grid Interactivo */
+        .section-title {
+            text-align: center;
+            margin: 50px 0 30px 0;
+            font-size: 2.5rem;
+            color: var(--verde-mex);
+            font-family: 'Permanent Marker', cursive;
+        }
+
+        .grid-menu {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            padding: 0 8%;
+            margin-bottom: 50px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 15px;
+            text-align: center;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+            transition: all 0.3s ease;
+            border-top: 6px solid var(--amarillo);
+        }
+
+        /* Efecto interactivo al pasar el mouse */
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 12px 20px rgba(206, 17, 38, 0.15);
+            border-top-color: var(--rojo-mex);
+        }
+
+        .emoji { 
+            font-size: 3.5rem; 
+            margin-bottom: 10px;
+        }
+
+        .card h3 {
+            font-size: 1.4rem;
+            margin-bottom: 10px;
+            color: #222;
+        }
+
+        .card p {
+            font-size: 0.95rem;
+            color: #666;
+            line-height: 1.4;
+        }
+
+        .precio {
+            display: block;
+            margin-top: 15px;
+            font-weight: bold;
+            color: var(--rojo-mex);
+            font-size: 1.3rem;
+        }
+
+        /* Ajuste específico para la sección de bebidas */
+        .beverage {
+            border-top-color: var(--verde-mex);
+        }
+        .beverage:hover {
+            border-top-color: var(--amarillo);
+        }
+
+        /* Pie de Página (Contacto) */
+        footer {
+            background-color: #1a1a1a;
+            color: white;
+            text-align: center;
+            padding: 50px 20px;
+            margin-top: 80px;
+            border-top: 6px solid var(--amarillo);
+        }
+
+        footer p {
+            margin: 10px 0;
+            font-size: 1.1rem;
+        }
+
+        footer strong {
+            color: var(--amarillo);
+        }
+
+        .socials { 
+            color: var(--amarillo); 
+            margin-top: 20px; 
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Encabezado y Logo -->
+    <header>
+        <div class="logo-container">
+            <div class="logo">🌵 Sabor Azteca 🌮</div>
+            <p>El mero sabor de México en Machala</p>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#comida">Menú Comida</a></li>
+                <li><a href="#bebidas">Bebidas</a></li>
+                <li><a href="#contacto">Ubicación</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Banner Principal -->
+    <section class="hero">
+        <h1>¡Ándele, Pídase Unos!</h1>
+        <p>Auténtica sazón mexicana para toda la familia machaleña.</p>
+        <a href="#comida" class="btn">Ver Menú Digital</a>
+    </section>
+
+    <!-- Menú Digital Interactivo -->
+    <main>
+        <h2 class="section-title" id="comida">Nuestras Especialidades</h2>
+        <div class="grid-menu">
+            <div class="card">
+                <div class="emoji">🌮</div>
+                <h3>Tacos al Pastor</h3>
+                <p>Tortilla de maíz artesanal, carne de cerdo adobada, piña, cebolla y cilantro fresco.</p>
+                <span class="precio">$4.50</span>
+            </div>
+            <div class="card">
+                <div class="emoji">🍲</div>
+                <h3>Chilaquiles</h3>
+                <p>Totopos crujientes bañados en salsa verde o roja piquito, queso, crema y pollo.</p>
+                <span class="precio">$6.00</span>
+            </div>
+            <div class="card">
+                <div class="emoji">🫓</div>
+                <h3>Quesadillas</h3>
+                <p>Tortilla de harina gigante doblada a la mitad y repleta de auténtico queso fundido.</p>
+                <span class="precio">$5.50</span>
+            </div>
+            <div class="card">
+                <div class="emoji">🧀</div>
+                <h3>Nachos con Queso</h3>
+                <p>Porción generosa bañada en queso cheddar tibio, jalapeños y un fresco pico de gallo.</p>
+                <span class="precio">$7.00</span>
+            </div>
+            <div class="card">
+                <div class="emoji">🌯</div>
+                <h3>Burritos</h3>
+                <p>Gran tortilla enrollada con frijol refrito, carne, arroz, queso y el secreto de la casa.</p>
+                <span class="precio">$6.50</span>
+            </div>
+        </div>
+
+        <h2 class="section-title" id="bebidas">Bebidas Típicas</h2>
+        <div class="grid-menu">
+            <div class="card beverage">
+                <div class="emoji">🥛</div>
+                <h3>Agua de Horchata</h3>
+                <p>Tradicional y súper refrescante bebida a base de arroz, leche y un toque de canela.</p>
+                <span class="precio">$2.00</span>
+            </div>
+            <div class="card beverage">
+                <div class="emoji">🍹</div>
+                <h3>Margaritas</h3>
+                <p>El balance perfecto de tequila, licor de naranja y jugo de limón con su borde de sal.</p>
+                <span class="precio">$5.00</span>
+            </div>
+            <div class="card beverage">
+                <div class="emoji">🥤</div>
+                <h3>Jarritos</h3>
+                <p>Auténticos refrescos mexicanos importados, disponibles en varios sabores frutales.</p>
+                <span class="precio">$2.50</span>
+            </div>
+        </div>
+    </main>
+
+    <!-- Pie de Página / Contacto -->
+    <footer id="contacto">
+        <p>📍 Ubicados en el centro de <strong>Machala, El Oro</strong></p>
+        <p>📱 Pedidos y Reservas al: 099-999-9999</p>
+        <div class="socials">✨ ¡Te esperamos para compartir en familia! ✨</div>
+    </footer>
+
+</body>
+</html>
